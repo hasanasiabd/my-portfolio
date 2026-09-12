@@ -62,10 +62,10 @@ export const personalData = {
 
   socialLinks: {
     github: "https://github.com/hasanasiabd",
-    linkedin: "https://www.linkedin.com/in/md-hasan-bd/",
+    linkedin: "https://www.linkedin.com/in/hasanasiabd/",
     email: "mailto:litter-zoning-muck@duck.com",
     twitter: "https://twitter.com/hasanasiabd",
-    facebook: "https://www.facebook.com/hasanasiabd"
+    facebook: "https://www.facebook.com/profile.php?id=61594491383194"
   },
 
   resumeLink: "/MD_HASAN_Resume.pdf",

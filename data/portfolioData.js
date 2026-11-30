@@ -6,7 +6,7 @@ export const personalData = {
   bio: "I build fast, responsive, and modern web applications that deliver seamless user experiences and exceptional performance.",
   
   about: {
-    experienceYears: "2+",
+    experienceYears: "3+",
     title: "Passionate Web Developer Crafting Modern Digital Experiences",
     description: "I have been working in web development for over 2 years. My primary goal is to build clean UI, high-performance, and scalable web applications that provide the ultimate user experience.",
     highlights: [
@@ -40,7 +40,7 @@ export const personalData = {
       image: "https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&q=80&w=800",
       techStack: ["Next.js", "Tailwind CSS", "MongoDB", "Stripe"],
       liveLink: "#",
-      githubLink: "https://github.com/hasanasiabd"
+      githubLink: "https://github.com/hasanasiabd/ecommerce"
     },
     {
       title: "Task Management Web App",
@@ -63,9 +63,9 @@ export const personalData = {
   socialLinks: {
     github: "https://github.com/hasanasiabd",
     linkedin: "https://www.linkedin.com/in/hasanasiabd/",
-    email: "mailto:litter-zoning-muck@duck.com",
+    email: "mailto:hasanasiabd@duck.com",
     twitter: "https://twitter.com/hasanasiabd",
-    facebook: "https://www.facebook.com/profile.php?id=61594491383194"
+    facebook: "https://www.facebook.com/hasanbdasia"
   },
 
   resumeLink: "/MD_HASAN_Resume.pdf",

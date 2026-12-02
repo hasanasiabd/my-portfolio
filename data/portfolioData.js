@@ -57,7 +57,15 @@ export const personalData = {
       techStack: ["Next.js", "Tailwind CSS", "Framer Motion"],
       liveLink: "#",
       githubLink: "https://github.com/hasanasiabd"
-    }
+    },
+    {
+      title: "LendLoop",
+      description: "A neighborhood tool-lending platform built with Next.js, Clerk authentication, and a Convex backend — borrow what you need, lend what you don't.",
+      image: "/projects/lendloop-preview.png",
+      techStack: ["Next.js", "TypeScript", "Convex", "n8n"],
+      liveLink: "https://lendloop-plum.vercel.app",
+      githubLink: "https://github.com/hasanasiabd/lendloop"
+    },
   ],
 
   socialLinks: {

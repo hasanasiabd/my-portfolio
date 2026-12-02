@@ -70,7 +70,7 @@ export const personalData = {
       title: "DevGear Reviews",
       description: "A zero-database affiliate review site with product reviews, side-by-side comparison, and a Gemini AI shopping concierge, built with Next.js and TypeScript.",
       image: "/projects/devgear-preview.png",
-      techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Gemini AI"],
+      techStack: ["Next.js", "TypeScript", "Tailwind CSS", "LLM AI"],
       liveLink: "https://affiliate-template-pro.vercel.app/",
       githubLink: "https://github.com/hasanasiabd/affiliate-template-pro"
     },

@@ -66,6 +66,14 @@ export const personalData = {
       liveLink: "https://lendloop-plum.vercel.app",
       githubLink: "https://github.com/hasanasiabd/lendloop"
     },
+    {
+      title: "DevGear Reviews",
+      description: "A zero-database affiliate review site with product reviews, side-by-side comparison, and a Gemini AI shopping concierge, built with Next.js and TypeScript.",
+      image: "/projects/devgear-preview.png",
+      techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Gemini AI"],
+      liveLink: "https://affiliate-template-pro.vercel.app/",
+      githubLink: "https://github.com/hasanasiabd/affiliate-template-pro"
+    },
   ],
 
   socialLinks: {
